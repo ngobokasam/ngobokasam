@@ -9,10 +9,10 @@ I’m a Network & Internet Technology specialist with hands-on experience in com
 • 🌱 Currently learning: Deeper networking architectures, cloud/system administration, and AI tooling
 • 🤝 Open to collaborating on: Network setups, IoT/tech projects, web builds, and QA/testing opportunities
 • 🧪 Quality & Testing: Experience evaluating software and digital products for usability and bugs.
-• 📫 How to reach me: Connect with me right here on GitHub or** 
-• samuelngoboka76@gmail.com **
-• 0795875742**
-• _ngoboka.sam on Instagram **
+• 📫 How to reach me: Connect with me right here on GitHub or
+• samuelngoboka76@gmail.com 
+• 0795875742
+• _ngoboka.sam on Instagram 
 
 ───
 
