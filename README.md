@@ -2,6 +2,7 @@
 Hi there 👋 I'm Samuel
 
 I’m a Network & Internet Technology specialist with hands-on experience in computer networking, fiber optics, wireless networks, Windows Server, and IoT systems. I also explore practical AI workflows, web creation, and software testing.
+🌎 **Live Portfolio:** https://ngobokasam.github.io
 
 • 🔭 Currently working on: Building practical networking projects.
 • 🌱 Currently learning: Deeper networking architectures, cloud/system administration, and AI tooling
